@@ -1,41 +1,52 @@
-.header{
-    background-image:  linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)) ,url(images/netfbkg.jpg);
-   width: 100%;
-   height: 100vh;
-background-position: center;
-background-size: cover;
-padding: 10px,8%;
+.header {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(images/netfbkg.jpg);
+  width: 100%;
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  padding: 10px, 8%;
 }
-body{
+
+body {
   background-color: black;
   color: white;
 }
-nav{
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+nav {
   justify-content: space-between;
   padding: 5px 180px;
   display: flex;
   align-items: center;
 }
-span{
+
+span {
   display: inline-flex;
   margin: 15px;
- 
+
   font-size: 50px;
   height: 18px;
 }
-.button{
-border: 0;
-outline: 0;
-margin-left: 10px;
-font-size: 12px;
-    padding: 7px 20px;
 
- align-items:center;
+.button {
+  border: 0;
+  outline: 0;
+  margin-left: 10px;
+  font-size: 12px;
+  padding: 7px 20px;
+
+  align-items: center;
 }
-#english img{
+
+#english img {
   width: 15px;
   margin: 5px;
 }
+
 /* .navbar{
     display: flex;
 } */
@@ -43,168 +54,208 @@ font-size: 12px;
     font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
     color: red;
 } */
-#english{
-    background-color: black;
-    color: white;
-    height: 34px;
-    width: 100px;
-    /* line-height: 1.25rem; */
-    border:1px solid rgba(128, 128, 128, 0.452);
-   cursor: pointer;
-   display: inline-flex;
-   align-items: center;
-  
-   font-family: 'Belanosima', sans-serif;
+#english {
+  background-color: black;
+  color: white;
+  height: 34px;
+  width: 100px;
+  /* line-height: 1.25rem; */
+  border: 1px solid rgba(128, 128, 128, 0.452);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+
+  font-family: 'Belanosima', sans-serif;
 }
-#signout{
-    background-color: red;
-    color: white;
-    height: 34px;
-    width: 100px;
-   /* line-height: 1.25rem; */
-   border-radius: 5px;
-   border: none;
-   font-size: 12px;
-   padding: 4px 16px;
-cursor: pointer;
-font-family: 'Belanosima', sans-serif;
+
+#signout {
+  background-color: red;
+  color: white;
+  height: 34px;
+  width: 100px;
+  /* line-height: 1.25rem; */
+  border-radius: 5px;
+  border: none;
+  font-size: 12px;
+  padding: 4px 16px;
+  cursor: pointer;
+  font-family: 'Belanosima', sans-serif;
 }
-.headercontent{
+
+
+.headercontent {
   text-align: center;
   margin-top: 90px;
   top: 50%;
   left: 50%;
-  transform: translate(-50%,-50%);
-position: absolute;
+  transform: translate(-50%, -50%);
+  position: absolute;
 
 
 }
-h1{
+
+h1 {
   margin: 0;
-    font-size: 2.5rem;
-    display: block;
-    font-weight: 700;
-    letter-spacing: 0!important;
-    /* font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif; */
-    font-family: 'Belanosima', sans-serif;
-    word-spacing: 2px;
-   height: 30px;
-    text-align: center;
-    display: block;
-    margin-block-start: 0.67em;
-    margin-block-end: 0.67em;
-    margin-inline-start: 0px;
-    margin-inline-end: 0px;
+  font-size: 2.5rem;
+  display: block;
+  font-weight: 700;
+  letter-spacing: 0 !important;
+  /* font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif; */
+  font-family: 'Belanosima', sans-serif;
+  word-spacing: 2px;
+  height: 30px;
+  text-align: center;
+  display: block;
+  line-height: 1;
+  margin-block-start: 0.67em;
+  margin-block-end: 0.67em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
 }
-h3{
+
+h3 {
   font-size: 1.125rem;
   font-weight: 400;
-  letter-spacing: 0!important;
-  font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+  letter-spacing: 0 !important;
+
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
 }
-.signup{
-  font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+
+.signup {
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
   font-size: 20px;
   font-weight: 500px;
   background-color: rgba(255, 0, 0, 0.877);
   color: white;
   border-radius: 4px;
-align-items: center;
- padding: 15px 20px;
- letter-spacing: 0!important;
- border: 1px solid black;cursor: pointer;
- position: relative;
+  align-items: center;
+  padding: 15px 20px;
+  letter-spacing: 0 !important;
+  border: 1px solid black;
+  cursor: pointer;
+  position: relative;
 
 }
-.signup :hover ::after{
+
+.signup :hover ::after {
   color: rgba(255, 0, 0, 0.685);
 }
 
 
-.features{
-padding: 50px 12%;
-font-size: 22px;
+.features {
+  padding: 50px 12%;
+  font-size: 22px;
 }
 
-.row{
-display: flex;
-width: 100%;
-align-items: center;
-flex-wrap: wrap;
-padding: 50px 0;
+.row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 50px 0;
 
 }
 
-.textcol{
-flex-basis: 50%;
-margin-bottom: 20px;
+.textcol {
+  flex-basis: 50%;
+  margin-bottom: 20px;
 
 }
-.features h2{
+
+.features h2 {
   font-weight: 600;
   font-size: 50px;
-  margin-bottom:20px : ;
+  margin-bottom: 20px;
 }
-.textcol p{
+
+.textcol p {
   margin: 1rem 0 0;
   font-size: 1.125rem;
   font-weight: 400;
   display: block;
   margin-block-start: 1em;
   margin-block-end: 1em;
-  font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
- 
-}
-.imgcol{
-flex-basis: 50%;
-margin-bottom: 20px;
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
 
 }
-.imgcol img{
+
+.imgcol {
+  flex-basis: 50%;
+  margin-bottom: 20px;
+
+}
+
+.imgcol img {
   display: block;
   width: 90%;
   margin: auto;
 }
+/* TV Video Overlay */
+.tv-container {
+  position: relative;
+  display: inline-block;
+}
 
-.faq h2{
+.tv-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+  position: relative;
+  z-index: 2;
+
+}
+
+.tv-container .tv-video {
+  position: absolute;
+  top: 20.5%;
+  left: 14.5%;
+  z-index: 1;
+  object-fit: cover;
+}
+
+.faq h2 {
   font-weight: 500;
   font-size: 50px;
   margin-bottom: 20px;
 }
-.faq{
-  border-top:  9px solid rgba(128, 128, 128, 0.387);
+
+.faq {
+  border-top: 9px solid rgba(128, 128, 128, 0.387);
   padding: 10px 12%;
   text-align: center;
-  font-size:18px ;
+  font-size: 18px;
 
 }
-.ques{
-width: 100%;
-margin: 20px auto;
-max-width: 750px;
+
+.ques {
+  width: 100%;
+  margin: 20px auto;
+  max-width: 750px;
 }
-.ques li{
+
+.ques li {
   list-style-type: none;
-width: 100%;
-padding: 5px;
+  width: 100%;
+  padding: 5px;
 }
 
-.ques li label{
-display: flex;
-align-items: center;
-font-weight: 500;
-/* font-size: 20px; */
-background-color: rgba(128, 128, 128, 0.349);
-margin-bottom: 20px;
-cursor: pointer;
-position: relative;
-padding: 20px 20px;
-color: inherit;
-font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
-    font-size: 20px;
-    text-align: left;
+.ques li label {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  /* font-size: 20px; */
+  background-color: rgba(128, 128, 128, 0.349);
+  margin-bottom: 20px;
+  cursor: pointer;
+  position: relative;
+  padding: 20px 20px;
+  color: inherit;
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+  font-size: 20px;
+  text-align: left;
 }
-label::after{
+
+label::after {
   content: '+';
   font-size: 34px;
   position: absolute;
@@ -212,156 +263,235 @@ label::after{
   transition: transform 0.5s;
 
 }
-input[type="radio"]{
+
+input[type="radio"] {
   display: none;
 }
+
 .ques .content {
 
- background-color: rgba(128, 128, 128, 0.349);
-  padding:0 20px ;
-  max-height:0 ;
-  text-align:left ;
+  background-color: rgba(128, 128, 128, 0.349);
+  padding: 0 20px;
+  max-height: 0;
+  text-align: left;
   overflow: hidden;
-  font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
-  transition: max height 0.5s ,padding 0.5s;
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+  transition: max height 0.5s, padding 0.5s;
 }
-.ques input[type="radio"]:checked + label + .content{
+
+.ques input[type="radio"]:checked+label+.content {
   max-height: 600px;
   padding: 30px 20px;
 }
-.ques input[type="radio"]:checked + label::after{
-transform: rotate(135deg);
+
+.ques input[type="radio"]:checked+label::after {
+  transform: rotate(135deg);
 }
 
-.signup1{
+.signup1 {
   color: white;
   background-color: rgba(255, 0, 0, 0.87);
-padding: 12px 24px;
+  padding: 12px 24px;
   font-size: 18px;
   border-radius: 4px;
-border: 1px solid black;
+  border: 1px solid black;
   position: relative;
   font-weight: 300;
   cursor: pointer;
 
 }
-.signup1 :hover::after{
-color: rgba(255, 0, 0, 0.661);
+
+.signup1 :hover::after {
+  color: rgba(255, 0, 0, 0.661);
 }
 
 
 
-.footer{
+.footer {
   border-top: 9px solid rgba(128, 128, 128, 0.387);
   padding: 50px 15% 10px;
   color: white;
 
 }
-.footer p{
+
+.footer p {
   margin-bottom: 30px;
   font-size: 18px;
   font-weight: 400;
-  font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
 }
-.footer .col{
+
+.footer .col {
   flex-basis: 33%;
   flex-grow: (1);
   margin-bottom: 20px;
 }
-.footer .row .col a{
-  display:block;
+
+.footer .row .col a {
+  display: block;
   color: whitesmoke;
   text-decoration: underline;
   font-size: 12px;
   margin-bottom: 10px;
   align-items: center;
-line-height: 20px;
-font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+  line-height: 20px;
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
 
 }
-.footer p a{
-  color:whitesmoke ;
+
+.footer p a {
+  color: whitesmoke;
   text-decoration: underline;
-  font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
- 
+  font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+
 }
-.footer .row{
+
+.footer .row {
   align-items: flex-start;
   padding: 10px 0;
 }
 
-/* @media :only screen and (max-width:600px) {
-  .logo{
-    width: 100px;
+/* Responsive Design */
 
+/* Mobile first (max-width: 600px) */
+@media only screen and (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
   }
-  nav button{
-    padding: 5px 10px;
-  }
-  nav #english{
-    padding:4px 8px ;
-  }
-  .headercontent{
-    position: unset;
-    transform: none;
-    padding-top: 150px;
 
+  nav img.logo {
+    width: 120px;
+    height: auto;
+    margin-bottom: 10px;
   }
-  .headercontent h1{
-    font-size: 30px;
-  }
-  #signup{
-    font-size: 12px;
-    padding:10px 15px ;
-  }
-} */
 
-/* .intro{
-    color: white;
+  .button {
+    margin: 10px 0;
+  }
 
-}
-.pagebreak{
-    width: 100%;
-    height: 0.5rem;
+  .headercontent {
     position: absolute;
-    bottom: -0.5rem;
-    background-color: rgb(35,35,35);
-}
-.head1{
-    font-family: 'Times New Roman', Times, serif;
-}
-.intro1{
-    color: white;
-}
-.intro{
-    color: white;
-}
-.head1{
-    color: white;
-}
-.i1{
-    display: ;
-} */
-/* 
-.footer{
-  background-color: black;
-  align-items: center;
-}
-li{
-  list-style-type: none;
-}
-a{
-  color: grey;
-  text-decoration: underline;
-}
-.footer-cols{
-  display: flex;
+    transform: none;
+    margin-top: 10px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+  }
 
-}
-li{
-  line-height: 34px; */
+  .headercontent h1 {
+    font-size: 1.6rem;
+    line-height: 1.2;
+    margin-left: auto;
+    margin-right: auto;
 
-/* p{
-  color: grey;
-  font-family: 'Times New Roman', Times, serif;
-} */
+    /* margin: 15px 0; */
+
+  }
+
+  .headercontent h3 {
+    font-size: 1rem;
+    margin: 10px 0;
+
+  }
+
+  .signup,
+  .signup1 {
+    font-size: 14px;
+    padding: 10px 16px;
+    margin-top: 15px;
+  }
+
+  .row {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .textcol,
+  .imgcol {
+    flex-basis: 100%;
+    margin-bottom: 20px;
+
+  }
+
+  .features h2 {
+    margin-bottom: 15px;
+  }
+
+  .features h2,
+  .faq h2 {
+    font-size: 28px;
+
+  }
+
+  .faq {
+    padding: 20px 5%;
+    font-size: 16px;
+  }
+
+  .ques li label {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .footer {
+    padding: 20px 5%;
+    text-align: center;
+  }
+
+  .footer .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer .col {
+    flex-basis: 100%;
+    margin-bottom: 20px;
+  }
+
+  .footer p {
+    font-size: 14px;
+  }
+
+  .footer .row .col a {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+}
+
+/* Tablets (max-width: 992px) */
+@media only screen and (max-width: 992px) {
+  nav {
+    padding: 10px 40px;
+  }
+
+  .headercontent h1 {
+    font-size: 2rem;
+  }
+
+  .features h2 {
+    font-size: 36px;
+  }
+
+  .textcol,
+  .imgcol {
+    flex-basis: 100%;
+    text-align: center;
+  }
+}
+
+/* Large screens (1200px and up) */
+@media only screen and (min-width: 1200px) {
+  .headercontent h1 {
+    font-size: 3rem;
+  }
+
+  .features h2 {
+    font-size: 54px;
+  }
+}
+
+
+
